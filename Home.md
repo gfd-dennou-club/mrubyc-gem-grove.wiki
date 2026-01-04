@@ -16,13 +16,12 @@ Welcome to the mrubyc-gem-grove wiki!
 GROVE コネクタには端子が 4 つあるが，回路としては SIG ピンで PWM 信号を扱うように作られている．
 GROVE コネクタをジャンパケーブルへ変換するケーブルを用いて，黒ケーブル (GND) を GND 端子に，赤ケーブル (VCC) を 3.3 V 端子に， 黄色ケーブル (SIG) を適当な空いている GPIO 端子に接続すればよい．
 
-このセクションで挙げているセンサー群の使い方は，[[PWM のサンプル|Samples_PWM]]と同じである．また，前述の GPIO (入力) で挙げたセンサー群も PWM でも扱うことができる．
 
-![image](https://github.com/user-attachments/assets/eacc01d2-d0b0-4f50-871e-8dad70ce39f7) (ブザー)
+| 写真 | 機器名 | 特徴・詳細リンク |
+| :---: | :--- | :--- |
+| ![image](https://github.com/user-attachments/assets/eacc01d2-d0b0-4f50-871e-8dad70ce39f7)  | **ブザー** | [利用方法](PWM_buzzer) |
+| ![image](https://github.com/user-attachments/assets/fea72aff-fcbe-4ee1-b911-fa357bc3e607)  | **サーボモータ** | [利用方法](GPIO_servoMotor)|
 
-![image](https://github.com/user-attachments/assets/fea72aff-fcbe-4ee1-b911-fa357bc3e607) (サーボモータ)
-
-なお，前述の GPIO のセクションで挙げた機器も PWM 機能を使って動作させられることに注意されたい．
 
 ## ADC 
 
