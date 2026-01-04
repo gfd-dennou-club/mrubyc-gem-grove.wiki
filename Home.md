@@ -20,7 +20,7 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 | 写真 | 機器名 | 特徴・詳細リンク |
 | :---: | :--- | :--- |
 | ![image](https://github.com/user-attachments/assets/eacc01d2-d0b0-4f50-871e-8dad70ce39f7)  | **ブザー** | [利用方法](PWM_buzzer) |
-| ![image](https://github.com/user-attachments/assets/fea72aff-fcbe-4ee1-b911-fa357bc3e607)  | **サーボモータ** | [利用方法](GPIO_servoMotor)|
+| ![image](https://github.com/user-attachments/assets/fea72aff-fcbe-4ee1-b911-fa357bc3e607)  | **サーボモータ** | [利用方法](PWM_servoMotor)|
 
 
 ## ADC 
