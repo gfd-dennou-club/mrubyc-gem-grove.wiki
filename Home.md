@@ -27,19 +27,15 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 
 GROVE コネクタには端子が 4 つあるが，ADC 機能を使う場合は VCC，GND，SIG につながるピンをつなげればよい． 例えば，ブザーを松江高専の実習ボードにつなぐ場合は，以下のように，GROVE コネクタをジャンパケーブルへ変換するケーブルを用いて，黒ケーブルを一番端の GND 端子に，赤ケーブルを GND の隣の 3.3V 端子に，SIG の黄色ケーブルを適当な空いている GPIO 端子に接続すればよい．
 
-このセクションで挙げているセンサー群の使い方は，[[ADC のサンプル|Samples_ADC]]と同じである．
+| 写真 | 機器名 | 特徴・詳細リンク |
+| :---: | :--- | :--- |
+| ![image](https://github.com/user-attachments/assets/7a37896a-3626-4851-bbd1-d7e9866f3329)  | **回転角速度センサ** | [利用方法](GPIO_LED) |
+| ![image](https://github.com/user-attachments/assets/d5186132-2654-4d3e-b9de-a37dbae8ef30)  | **サウンドセンサ** | [利用方法](GPIO_miniFan)|
+| ![image](https://github.com/user-attachments/assets/7298a9af-f396-4730-820a-7822b0be7290) 
+ | **ライトセンサ** | [利用方法](GPIO_relay) |
+| <img width="200" alt="image" src="https://github.com/user-attachments/assets/058697ae-6bd6-4859-8e3c-4d1fbcdbf46c" />
+ | **温度センサ** | [利用方法](ADC_TemperatureSensorV1.2)|
 
-+ [[ADC_回転角速度センサ]]
-![image](https://github.com/user-attachments/assets/7a37896a-3626-4851-bbd1-d7e9866f3329) 
-
-+ [[ADC_サウンドセンサ]]
-![image](https://github.com/user-attachments/assets/d5186132-2654-4d3e-b9de-a37dbae8ef30) 
-
-+ [[ADC_ライトセンサ]]
-![image](https://github.com/user-attachments/assets/7298a9af-f396-4730-820a-7822b0be7290) 
-
-+ [[ADC_温度センサ]] (grove_TemperatureSensorV1.2)
-<img width="206" height="187" alt="image" src="https://github.com/user-attachments/assets/058697ae-6bd6-4859-8e3c-4d1fbcdbf46c" />
 
 
 ## I2C
