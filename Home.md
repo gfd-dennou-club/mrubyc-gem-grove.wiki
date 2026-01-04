@@ -5,9 +5,9 @@ Welcome to the mrubyc-gem-grove wiki!
 | 写真 | 機器名 | 特徴・詳細リンク |
 | :---: | :--- | :--- |
 | ![image](https://github.com/user-attachments/assets/b842f4ef-4a15-42ee-a415-66cf092298cd)  | **LED** | [利用方法](GPIO_LED) |
-| ![image](https://github.com/user-attachments/assets/fba47617-2614-4c7f-b951-befb91631b5d)  | **ミニファン** | [利用方法](GPIO_miniFan)]|
+| ![image](https://github.com/user-attachments/assets/fba47617-2614-4c7f-b951-befb91631b5d)  | **ミニファン** | [利用方法](GPIO_miniFan)|
 | ![image](https://github.com/user-attachments/assets/062371f6-3850-47cb-b95b-4b33b5f21287)  | **リレー** | [利用方法](GPIO_relay) |
-| ![image](https://github.com/user-attachments/assets/0e26b7cf-1eef-465d-8a98-5dc64557e7fc)  | **タクトスイッチ** | [利用方法](GPIO_switch)]]|
+| ![image](https://github.com/user-attachments/assets/0e26b7cf-1eef-465d-8a98-5dc64557e7fc)  | **タクトスイッチ** | [利用方法](GPIO_switch)]|
 | ![image](https://github.com/user-attachments/assets/526f8d2f-38fc-4159-9ec4-5b7316fb56d3)  | **モーションセンサ** | [利用方法](GPIO_pirMotion) |
 | <img width="200" alt="image" src="https://github.com/user-attachments/assets/520811d4-d9b6-4e84-904c-9ef0094970aa" /> | **タッチセンサー** | [利用方法](GPIO_TouchSensorV1.2)|
 
