@@ -1,4 +1,4 @@
-<img width="200" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />
+<img width="400" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />
 
 https://www.seeedstudio.com/Grove-High-Precision-Barometer-Sensor-DPS310-p-4397.html
 
@@ -12,7 +12,7 @@ https://www.seeedstudio.com/Grove-High-Precision-Barometer-Sensor-DPS310-p-4397.
 
 ### モードの違い (:mode)
 
-:command (デフォルト) : read メソッドを呼んだ瞬間にセンサへ「計測開始」を指示し、完了を待ってから値を読み取ります。
++ :command (デフォルト) : read メソッドを呼んだ瞬間にセンサへ「計測開始」を指示し、完了を待ってから値を読み取ります。
   + メリット: 消費電力を最小限に抑えられます（計測時以外はスリープ）。
   + デメリット: measure 内で sleep が発生するため、実行に少し時間がかかります（OSR64の場合、約0.17秒）。
   + 用途: 数分おきの記録など、頻度の低い計測。
