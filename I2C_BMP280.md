@@ -33,13 +33,13 @@
 
 ```ruby
 i2c = I2C.new
-sht = BMP280.new(i2c, osr_t: :x1, osr_p: :x4)
+bmp = BMP280.new(i2c, osr_t: :x1, osr_p: :x4)
 
 loop do
-  if sht.read
+  if bmp.read
     puts "----"
-    puts "temp: #{sht.temperature}"
-    puts "pres: #{sht.pressure}"
+    puts "temp: #{bmp.temperature}"
+    puts "pres: #{bmp.pressure}"
   end
   sleep 1
 end
