@@ -59,5 +59,8 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 | <img width="200" src="https://github.com/user-attachments/assets/ea534ee0-6d3c-4c81-9c85-818ecbf5e876" />| ** ステップカウンター ** | BMA456 [利用方法](I2C_BMA456)|
 | <img width="200" src="https://github.com/user-attachments/assets/286db367-5a04-4770-84a1-cbf69df918f9" />| ** 照度・カラー ** | TMG39931 [利用方法](I2C_TMG39931)|
 | <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| ** 距離 (ToF) ** | VL53L0X [利用方法](I2C_VL53L0X)|
+| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| ** CO2, 温度，湿度 ** | SCD41 [利用方法](I2C_SCD41)|
+| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| ** タッチ ** | MPR121 [利用方法](I2C_MPR121)|
+| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| ** 磁気 ** | AS5600 [利用方法](I2C_AS5600)|
 
 
