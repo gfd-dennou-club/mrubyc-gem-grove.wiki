@@ -50,10 +50,14 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 
 | 写真 | 機器名 | 特徴・詳細リンク |
 | :---: | :--- | :--- |
-| <img width="200" src="https://github.com/user-attachments/assets/808eadde-5862-462f-ad0c-3032cb2a27e2" /> | ** 温度センサ ** | SHT35 [利用方法](I2C_SHT35) |
+| <img width="200" src="https://github.com/user-attachments/assets/808eadde-5862-462f-ad0c-3032cb2a27e2" /> | ** 温度 ** | SHT35 [利用方法](I2C_SHT35) |
 | <img width="200" src="https://github.com/user-attachments/assets/b8bfd76b-9bf1-427c-88a1-34d1fcbc6ab2" />| ** UNIT ENV-II ** | SHT30 [利用方法](I2C_SHT30), BMP280 [利用方法](I2C_BMP280) |
 | <img width="200" src="https://github.com/user-attachments/assets/7cd8e6cd-9c39-4d5a-ba93-4f0eedb51753" /> | ** UNIT ENV-IV ** | SHT40 [利用方法](I2C_SHT40), BMP280 [利用方法](I2C_BMP280) |
-| <img width="200" src="https://github.com/user-attachments/assets/eb1873c1-883a-4ad0-9b54-fe8ef373e427" />| **温度・気圧・ガス** | BME688 [利用方法](I2C_BME688)|
-| <img width="200" src="https://github.com/user-attachments/assets/eb1873c1-883a-4ad0-9b54-fe8ef373e427" />| ** 気圧 ** | DPS310 [利用方法](I2C_DPS310)|
+| <img width="200" src="https://github.com/user-attachments/assets/eb1873c1-883a-4ad0-9b54-fe8ef373e427" />| **温度・湿度・気圧・ガス** | BME688 [利用方法](I2C_BME688)|
+| <img width="200" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />| ** 気圧 ** | DPS310 [利用方法](I2C_DPS310)|
+| <img width="200" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />| ** 紫外線 ** | VEML6070 [利用方法](I2C_VEML6070)|
+| <img width="200" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />| ** ステップカウンター ** | BMA456 [利用方法](I2C_BMA456)|
+| <img width="200" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />| ** 照度・カラー ** | TMG39931 [利用方法](I2C_TMG39931)|
+| <img width="200" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />| ** 距離 (ToF) ** | VL53L0X [利用方法](I2C_VL53L0X)|
 
 
