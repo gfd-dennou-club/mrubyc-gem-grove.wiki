@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/7a37896a-3626-4851-bbd1-d7e9866f3329)
+![image](https://github.com/user-attachments/assets/7298a9af-f396-4730-820a-7822b0be7290)
 
 https://www.seeedstudio.com/Grove-Light-Sensor-v1-2-LS06-S-phototransistor.html
 
