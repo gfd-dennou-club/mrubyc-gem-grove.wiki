@@ -21,11 +21,11 @@ bma = BMA456.new(i2c, range: :g4)
 
 loop do
   if bma.read
-    puts "傾き: #{bma.tilt}"
-    puts "歩数: #{bma.sw_steps} steps (SW)"
-    puts "Accel: #{bma.accel[:x]}, #{bma.accel[:y]}, #{bma.accel[:z]}"
-    puts "Accel_raw: #{bma.accel_raw[:x]}, #{bma.accel_raw[:y]}, #{bma.accel_raw[:z]}"
-    puts "Temp:  #{bma.temperature}"  #温度は整数
+    puts "傾き: #{bma.tilt}"                                                             #デバイスの向き（Face Up, Landscape Leftなど）
+    puts "歩数: #{bma.sw_steps} steps (SW)"                                              #プログラム起動時からの累計歩数
+    puts "Accel: #{bma.accel[:x]}, #{bma.accel[:y]}, #{bma.accel[:z]}"                   # g 単位の加速度. 重力を含む
+    puts "Accel_raw: #{bma.accel_raw[:x]}, #{bma.accel_raw[:y]}, #{bma.accel_raw[:z]}"   #生データ
+    puts "Temp:  #{bma.temperature}"                                                     #センサーのチップ温度. 整数
   else
     puts "Measure failed"
   end
