@@ -39,6 +39,7 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 | ![image](https://github.com/user-attachments/assets/d5186132-2654-4d3e-b9de-a37dbae8ef30)  | **サウンドセンサ** | ADC, [利用方法](ADC_soundSensor)|
 | ![image](https://github.com/user-attachments/assets/7298a9af-f396-4730-820a-7822b0be7290)  | **ライトセンサ** | ADC, [利用方法](GPIO_lightSensor) |
 | <img width="200" alt="image" src="https://github.com/user-attachments/assets/058697ae-6bd6-4859-8e3c-4d1fbcdbf46c" /> | **温度センサ** | ADC, [利用方法](ADC_TemperatureSensorV1.2)|
+| <img width="200" src="https://github.com/user-attachments/assets/0168622c-0fbf-41a9-969c-4bc33a5a94d4" />  | **ロードセル** | HX711 とロードセルを組み合わせて利用, [利用方法](ADC_LoadCell_HX711) |
 
 ## その他
 
@@ -46,8 +47,8 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 | :---: | :--- | :--- |
 | <img width="200" src="https://github.com/user-attachments/assets/d47eb6c0-8764-4032-8e57-5e537bc5bfa5" />  | **LED (WS2813)** | WS2813  [利用方法](LED_WS2813) |
 | <img width="200" src="https://github.com/user-attachments/assets/1035c97d-bf14-4b31-9796-d6919acf997c" />  | **円形 LED** | [利用方法](circularLED)|
-|   | **HX711 + ロードセル** | ADC, [利用方法](GPIO_lightSensor) |
-| <img width="200" alt="image" src="https://github.com/user-attachments/assets/058697ae-6bd6-4859-8e3c-4d1fbcdbf46c" /> | **温度センサ** | ADC, [利用方法](ADC_TemperatureSensorV1.2)|
+
+
 
 
 ## I2C
