@@ -54,5 +54,6 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 | <img width="200" src="https://github.com/user-attachments/assets/b8bfd76b-9bf1-427c-88a1-34d1fcbc6ab2" />| ** UNIT ENV-II ** | SHT30 [利用方法](I2C_SHT30), BMP280 [利用方法](I2C_BMP280) |
 | <img width="200" src="https://github.com/user-attachments/assets/7cd8e6cd-9c39-4d5a-ba93-4f0eedb51753" /> | ** UNIT ENV-IV ** | SHT40 [利用方法](I2C_SHT40), BMP280 [利用方法](I2C_BMP280) |
 | <img width="200" src="https://github.com/user-attachments/assets/eb1873c1-883a-4ad0-9b54-fe8ef373e427" />| **温度・気圧・ガス** | BME688 [利用方法](I2C_BME688)|
+| <img width="200" src="https://github.com/user-attachments/assets/eb1873c1-883a-4ad0-9b54-fe8ef373e427" />| ** 気圧 ** | DPS310 [利用方法](I2C_DPS310)|
 
 
