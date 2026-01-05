@@ -6,12 +6,12 @@ GROVE コネクタには端子が 4 つあるが，回路としては SIG ピン
 
 | 写真 | 機器名 | 特徴・詳細リンク |
 | :---: | :--- | :--- |
-| ![image](https://github.com/user-attachments/assets/b842f4ef-4a15-42ee-a415-66cf092298cd)  | **LED** | GPIO (OUT), PWM [利用方法](GPIO_LED) |
-| ![image](https://github.com/user-attachments/assets/fba47617-2614-4c7f-b951-befb91631b5d)  | **ミニファン** | GPIO (OUT), PWM [利用方法](GPIO_miniFan)|
-| ![image](https://github.com/user-attachments/assets/062371f6-3850-47cb-b95b-4b33b5f21287)  | **リレー** | GPIO (OUT) [利用方法](GPIO_relay) |
-| ![image](https://github.com/user-attachments/assets/0e26b7cf-1eef-465d-8a98-5dc64557e7fc)  | **タクトスイッチ** | GPIO (IN) [利用方法](GPIO_button)|
-| ![image](https://github.com/user-attachments/assets/526f8d2f-38fc-4159-9ec4-5b7316fb56d3)  | **モーションセンサ** | GPIO (IN) [利用方法](GPIO_pirMotion) |
-| <img width="200" alt="image" src="https://github.com/user-attachments/assets/520811d4-d9b6-4e84-904c-9ef0094970aa" /> | **タッチセンサー** | GPIO (IN) [利用方法](GPIO_TouchSensorV1.2)|
+| ![image](https://github.com/user-attachments/assets/b842f4ef-4a15-42ee-a415-66cf092298cd)  | **LED** | GPIO (OUT), PWM, [利用方法](GPIO_LED) |
+| ![image](https://github.com/user-attachments/assets/fba47617-2614-4c7f-b951-befb91631b5d)  | **ミニファン** | GPIO (OUT), PWM,  [利用方法](GPIO_miniFan)|
+| ![image](https://github.com/user-attachments/assets/062371f6-3850-47cb-b95b-4b33b5f21287)  | **リレー** | GPIO (OUT), [利用方法](GPIO_relay) |
+| ![image](https://github.com/user-attachments/assets/0e26b7cf-1eef-465d-8a98-5dc64557e7fc)  | **タクトスイッチ** | GPIO (IN), [利用方法](GPIO_button)|
+| ![image](https://github.com/user-attachments/assets/526f8d2f-38fc-4159-9ec4-5b7316fb56d3)  | **モーションセンサ** | GPIO (IN), [利用方法](GPIO_pirMotion) |
+| <img width="200" alt="image" src="https://github.com/user-attachments/assets/520811d4-d9b6-4e84-904c-9ef0094970aa" /> | **タッチセンサー** | GPIO (IN), [利用方法](GPIO_TouchSensorV1.2)|
 
 ## PWM
 
@@ -21,10 +21,10 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 
 | 写真 | 機器名 | 特徴・詳細リンク |
 | :---: | :--- | :--- |
-| ![image](https://github.com/user-attachments/assets/b842f4ef-4a15-42ee-a415-66cf092298cd)  | **LED** | GPIO (OUT), PWM [利用方法](GPIO_LED) |
-| ![image](https://github.com/user-attachments/assets/fba47617-2614-4c7f-b951-befb91631b5d)  | **ミニファン** | GPIO (OUT), PWM [利用方法](GPIO_miniFan)|
-| ![image](https://github.com/user-attachments/assets/eacc01d2-d0b0-4f50-871e-8dad70ce39f7)  | **ブザー** | [利用方法](PWM_buzzer) |
-| ![image](https://github.com/user-attachments/assets/fea72aff-fcbe-4ee1-b911-fa357bc3e607)  | **サーボモータ** | [利用方法](PWM_servoMotor)|
+| ![image](https://github.com/user-attachments/assets/b842f4ef-4a15-42ee-a415-66cf092298cd)  | **LED** | GPIO (OUT), PWM, [利用方法](GPIO_LED) |
+| ![image](https://github.com/user-attachments/assets/fba47617-2614-4c7f-b951-befb91631b5d)  | **ミニファン** | GPIO (OUT), PWM, [利用方法](GPIO_miniFan)|
+| ![image](https://github.com/user-attachments/assets/eacc01d2-d0b0-4f50-871e-8dad70ce39f7)  | **ブザー** | PWM, [利用方法](PWM_buzzer) |
+| ![image](https://github.com/user-attachments/assets/fea72aff-fcbe-4ee1-b911-fa357bc3e607)  | **サーボモータ** | PWM, [利用方法](PWM_servoMotor)|
 
 
 ## ADC 
