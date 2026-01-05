@@ -12,7 +12,7 @@ https://www.seeedstudio.com/Grove-LED-Pack-p-4364.html
 
 ## サンプル (GPIO)
 
-LED の点灯・消灯を繰り返す．以下の例では LED の SIG (黄色) ケーブルを 14 ピンに接続．
+LED の点灯・消灯を繰り返す．以下の例では GROVE ケーブルの SIG (黄色) ケーブルを 14 ピンに接続．
 
 ```ruby
 led = GPIO.new(14, GPIO::OUT)
@@ -26,7 +26,7 @@ end
 
 ## サンプル (PWM)
 
-デューティー比を段階的に変更することで LED の明るさを段階的に変える．以下の例では LED の SIG (黄色) ケーブルを 14 ピンに接続．
+デューティー比を段階的に変更することで LED の明るさを段階的に変える．以下の例では GROVE ケーブルの SIG (黄色) ケーブルを 14 ピンに接続．
 
 ```ruby
 led = PWM.new(14, timer: 0)
