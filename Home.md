@@ -52,9 +52,9 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 
 | 写真 | 機器名 | 特徴・詳細リンク |
 | :---: | :--- | :--- |
-| <img width="1400" height="1050" alt="image" src="https://github.com/user-attachments/assets/808eadde-5862-462f-ad0c-3032cb2a27e2" /> | ** 温度センサ (SHT35) ** | SHT35 [利用方法](I2C_SHT35) |
-| <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/b8bfd76b-9bf1-427c-88a1-34d1fcbc6ab2" />| ** UNIT ENV-II (SHT30, BMP280) ** | SHT30 [利用方法](I2C_SHT30), BMP280 [利用方法](I2C_BMP280) |
-| <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/7cd8e6cd-9c39-4d5a-ba93-4f0eedb51753" /> | ** UNIT ENV-IV (SHT40, BMP280) ** | SHT40 [利用方法](I2C_SHT40), BMP280 [利用方法](I2C_BMP280) |
+| <img width="200" src="https://github.com/user-attachments/assets/808eadde-5862-462f-ad0c-3032cb2a27e2" /> | ** 温度センサ (SHT35) ** | SHT35 [利用方法](I2C_SHT35) |
+| <img width="200" src="https://github.com/user-attachments/assets/b8bfd76b-9bf1-427c-88a1-34d1fcbc6ab2" />| ** UNIT ENV-II (SHT30, BMP280) ** | SHT30 [利用方法](I2C_SHT30), BMP280 [利用方法](I2C_BMP280) |
+| <img width="200" src="https://github.com/user-attachments/assets/7cd8e6cd-9c39-4d5a-ba93-4f0eedb51753" /> | ** UNIT ENV-IV (SHT40, BMP280) ** | SHT40 [利用方法](I2C_SHT40), BMP280 [利用方法](I2C_BMP280) |
 | <img width="200" src="https://github.com/user-attachments/assets/1035c97d-bf14-4b31-9796-d6919acf997c" />  | **円形 LED** | [利用方法](circularLED)|
 
 
