@@ -6,6 +6,8 @@ https://www.seeedstudio.com/Grove-ADC-for-Load-Cell-HX711-p-4361.html
 
 + ロードセルを使う場合，HX711 のようなアンプが必要
 
+## クラス定義
+
 ## サンプル
 
 GROVE ケーブルの黄色線が DATA，白い路線が Clock となっている．
