@@ -8,7 +8,7 @@ https://www.seeedstudio.com/Grove-Relay.html
 
 ## サンプル (GPIO)
 
-以下の例では LED の SIG (黄色) ケーブルを 14 ピンに接続．
+以下の例では GROVE ケーブルの SIG (黄色) ケーブルを 14 ピンに接続．
 
 ```ruby
 led = GPIO.new(14, GPIO::OUT)
