@@ -4,7 +4,7 @@ https://www.seeedstudio.com/Grove-Relay.html
 
 ## 特徴
 
-+ GPIO 機能を入力モードで利用
++ GPIO 機能を出力モードで利用
 
 ## サンプル (GPIO)
 
