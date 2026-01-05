@@ -6,6 +6,11 @@ https://www.seeedstudio.com/Grove-ADC-for-Load-Cell-HX711-p-4361.html
 
 + ロードセルを使う場合，HX711 のようなアンプが必要
 
+## 接続方法
+
+<img width="500" src="https://github.com/user-attachments/assets/3b3444d3-8509-4d90-b379-232d21b3a14d" />
+
+
 ## クラス定義
 
 ## サンプル
