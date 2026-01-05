@@ -13,7 +13,7 @@ Low | 1.3 ms | 315 µA
 
 ```ruby 
 i2c = I2C.new
-sht = SHT40.new(i2c)
+sht = SHT40.new(i2c, repeatability: :high) #デフォルトは :high
 
 loop do
   if sht.read
