@@ -35,10 +35,10 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 
 | 写真 | 機器名 | 特徴・詳細リンク |
 | :---: | :--- | :--- |
-| ![image](https://github.com/user-attachments/assets/7a37896a-3626-4851-bbd1-d7e9866f3329)  | **回転角速度センサ** | [利用方法](ADC_rotaryAngleSensor) |
-| ![image](https://github.com/user-attachments/assets/d5186132-2654-4d3e-b9de-a37dbae8ef30)  | **サウンドセンサ** | [利用方法](ADC_soundSensor)|
-| ![image](https://github.com/user-attachments/assets/7298a9af-f396-4730-820a-7822b0be7290)  | **ライトセンサ** | [利用方法](GPIO_lightSensor) |
-| <img width="200" alt="image" src="https://github.com/user-attachments/assets/058697ae-6bd6-4859-8e3c-4d1fbcdbf46c" /> | **温度センサ** | [利用方法](ADC_TemperatureSensorV1.2)|
+| ![image](https://github.com/user-attachments/assets/7a37896a-3626-4851-bbd1-d7e9866f3329)  | **回転角速度センサ** | ADC, [利用方法](ADC_rotaryAngleSensor) |
+| ![image](https://github.com/user-attachments/assets/d5186132-2654-4d3e-b9de-a37dbae8ef30)  | **サウンドセンサ** | ADC, [利用方法](ADC_soundSensor)|
+| ![image](https://github.com/user-attachments/assets/7298a9af-f396-4730-820a-7822b0be7290)  | **ライトセンサ** | ADC, [利用方法](GPIO_lightSensor) |
+| <img width="200" alt="image" src="https://github.com/user-attachments/assets/058697ae-6bd6-4859-8e3c-4d1fbcdbf46c" /> | **温度センサ** | ADC, [利用方法](ADC_TemperatureSensorV1.2)|
 
 
 
