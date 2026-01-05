@@ -4,7 +4,7 @@ https://www.seeedstudio.com/Grove-Mini-Fan-v1-1.html
 
 ## 特徴
 
-+ GPIO 機能を入力モードで利用
++ GPIO 機能を出力モードで利用
 + PWM 機能で回転速度を制御可能
 
 
