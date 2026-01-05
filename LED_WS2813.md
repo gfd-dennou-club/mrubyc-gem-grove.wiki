@@ -24,7 +24,7 @@ $ make
 ## サンプル
 ```ruby
 # 単体LED（1個）の場合
-led = WS2813.new(gpio_pin: 18, led_count: 1)
+led = WS2813.new(18, led_count: 1)
 
 led.write_all(r: 255, g: 255, b: 255)  #白色
 sleep 3
@@ -41,7 +41,7 @@ loop do
 end
 
 ## テープライト（例: 30個）の場合
-#strip = WS2813.new(gpio_pin: 18, led_count: 30)
+#strip = WS2813.new(18, led_count: 30)
 
 ## 10番目のLEDだけ青くする
 #strip.write(index: 10, r: 0, g: 0, b: 255)
