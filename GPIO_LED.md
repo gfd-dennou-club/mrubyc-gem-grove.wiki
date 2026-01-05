@@ -6,7 +6,7 @@ https://www.seeedstudio.com/Grove-LED-Pack-p-4364.html
 
 ## 特徴
 
-+ GPIO 機能を入力モードで利用
++ GPIO 機能を出力モードで利用
 + PWM 機能で明るさを調整可能
 + 基板上の可変抵抗を調整することで (精密ドライバで回すことで)，LED の明るさを変化させられる 
 
