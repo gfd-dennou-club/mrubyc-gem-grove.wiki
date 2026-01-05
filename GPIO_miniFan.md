@@ -10,7 +10,7 @@ https://www.seeedstudio.com/Grove-Mini-Fan-v1-1.html
 
 ## サンプル (GPIO)
 
-ファンの回転．以下の例では LED の SIG (黄色) ケーブルを 14 ピンに接続．
+ファンの回転．以下の例では GROVE ケーブルの SIG (黄色) ケーブルを 14 ピンに接続．
 sleep が短いとうまく回転しないことがあることに注意．
 
 ```ruby
