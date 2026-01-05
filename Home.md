@@ -49,33 +49,3 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 | <img width="200" src="https://github.com/user-attachments/assets/1035c97d-bf14-4b31-9796-d6919acf997c" />  | **円形 LED** | [利用方法](circularLED)|
 
 
-
-
-## I2C
-
-キットに含まれる LCD は，[[ライブラリ mrubyc-gem-aqm0802a|https://github.com/gfd-dennou-club/mrubyc-gem-aqm0802a/]]を利用すればよい．
-この LCD  は松江高専の実習ボードに搭載されている LCD と中身は同じである．
-
-![image](https://github.com/user-attachments/assets/7d6d0a5f-4341-47ac-9ee1-4ed1322f2378)
-
-
-
-## 接続例
-
-<img src="https://github.com/user-attachments/assets/0033a373-4227-44de-acb6-00ece83b260c" width=400>
-
-![image](https://github.com/user-attachments/assets/f6427062-92c9-460e-accd-5160fe3f2588)
-
-
-## 備考
-- RGB LED (WS2813 mini) → 対応中
-- Temperature & Humidity Sensor → 今のところ mruby/c での対応予定なし
-
-![image](https://github.com/user-attachments/assets/3b66c224-0253-4510-a777-ecb00ce39fd4) (ミニモーションセンサー, 動作が安定しないので使わない)
-
-
-
-# I2C
-
-
-# Others
