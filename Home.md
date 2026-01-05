@@ -55,9 +55,9 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 | <img width="200" src="https://github.com/user-attachments/assets/7cd8e6cd-9c39-4d5a-ba93-4f0eedb51753" /> | ** UNIT ENV-IV ** | SHT40 [利用方法](I2C_SHT40), BMP280 [利用方法](I2C_BMP280) |
 | <img width="200" src="https://github.com/user-attachments/assets/eb1873c1-883a-4ad0-9b54-fe8ef373e427" />| **温度・湿度・気圧・ガス** | BME688 [利用方法](I2C_BME688)|
 | <img width="200" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />| ** 気圧 ** | DPS310 [利用方法](I2C_DPS310)|
-| <img width="200" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />| ** 紫外線 ** | VEML6070 [利用方法](I2C_VEML6070)|
-| <img width="200" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />| ** ステップカウンター ** | BMA456 [利用方法](I2C_BMA456)|
-| <img width="200" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />| ** 照度・カラー ** | TMG39931 [利用方法](I2C_TMG39931)|
-| <img width="200" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />| ** 距離 (ToF) ** | VL53L0X [利用方法](I2C_VL53L0X)|
+| <img width="200" src="https://github.com/user-attachments/assets/6de62d4d-26bf-4061-8f33-130bcef5ceb4" />| ** 紫外線 ** | VEML6070 [利用方法](I2C_VEML6070)|
+| <img width="200" src="https://github.com/user-attachments/assets/ea534ee0-6d3c-4c81-9c85-818ecbf5e876" />| ** ステップカウンター ** | BMA456 [利用方法](I2C_BMA456)|
+| <img width="200" src="https://github.com/user-attachments/assets/286db367-5a04-4770-84a1-cbf69df918f9" />| ** 照度・カラー ** | TMG39931 [利用方法](I2C_TMG39931)|
+| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| ** 距離 (ToF) ** | VL53L0X [利用方法](I2C_VL53L0X)|
 
 
