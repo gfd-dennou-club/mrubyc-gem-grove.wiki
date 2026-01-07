@@ -1,5 +1,3 @@
-![image](https://github.com/user-attachments/assets/fea72aff-fcbe-4ee1-b911-fa357bc3e607)
-
 https://www.seeedstudio.com/Grove-Servo.html
 
 ## 特徴
