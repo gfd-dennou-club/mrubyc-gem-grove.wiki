@@ -43,24 +43,26 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 
 | 写真 | 機器名 | 特徴・詳細リンク |
 | :---: | :--- | :--- |
-| <img width="200" src="https://github.com/user-attachments/assets/d47eb6c0-8764-4032-8e57-5e537bc5bfa5" />  | **LED_strip** | WS2813,  [利用方法](LED_WS2813) |
-| <img width="200" src="https://github.com/user-attachments/assets/1035c97d-bf14-4b31-9796-d6919acf997c" />  | **円形 LED** | MY9221, [利用方法](circularLED)|
+| <img width="200" src="https://github.com/user-attachments/assets/d47eb6c0-8764-4032-8e57-5e537bc5bfa5" />  | **LED_strip** | [WS2813](LED_WS2813) |
+| <img width="200" src="https://github.com/user-attachments/assets/1035c97d-bf14-4b31-9796-d6919acf997c" />  | **円形 LED** | [MY9221](circularLED)|
 
 ## I2C
 
 | 写真 | 機器名 | 特徴・詳細リンク |
 | :---: | :--- | :--- |
-| <img width="200" src="https://github.com/user-attachments/assets/808eadde-5862-462f-ad0c-3032cb2a27e2" /> | ** 温度 ** | SHT35 [利用方法](I2C_SHT35) |
-| <img width="200" src="https://github.com/user-attachments/assets/b8bfd76b-9bf1-427c-88a1-34d1fcbc6ab2" />| ** UNIT ENV-II ** | SHT30 [利用方法](I2C_SHT30), BMP280 [利用方法](I2C_BMP280) |
-| <img width="200" src="https://github.com/user-attachments/assets/7cd8e6cd-9c39-4d5a-ba93-4f0eedb51753" /> | ** UNIT ENV-IV ** | SHT40 [利用方法](I2C_SHT40), BMP280 [利用方法](I2C_BMP280) |
-| <img width="200" src="https://github.com/user-attachments/assets/eb1873c1-883a-4ad0-9b54-fe8ef373e427" />| **温度・湿度・気圧・ガス** | BME688 [利用方法](I2C_BME688)|
-| <img width="200" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />| ** 気圧 ** | DPS310 [利用方法](I2C_DPS310)|
-| <img width="200" src="https://github.com/user-attachments/assets/6de62d4d-26bf-4061-8f33-130bcef5ceb4" />| ** 紫外線 ** | VEML6070 [利用方法](I2C_VEML6070)|
-| <img width="200" src="https://github.com/user-attachments/assets/ea534ee0-6d3c-4c81-9c85-818ecbf5e876" />| ** ステップカウンター ** | BMA456 [利用方法](I2C_BMA456)|
-| <img width="200" src="https://github.com/user-attachments/assets/286db367-5a04-4770-84a1-cbf69df918f9" />| ** 照度・カラー ** | TMG39931 [利用方法](I2C_TMG39931)|
-| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| ** 距離 (ToF) ** | VL53L0X [利用方法](I2C_VL53L0X)|
-| <img width="200" src="https://github.com/user-attachments/assets/5fdc256f-7c6f-45b9-b718-0be4a8103642" />| ** CO2・温度・湿度 ** | SCD41 [利用方法](I2C_SCD41)|
-| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| ** タッチ ** | MPR121 [利用方法](I2C_MPR121)|
-| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| ** 磁気 ** | AS5600 [利用方法](I2C_AS5600)|
+| <img width="200" src="https://github.com/user-attachments/assets/808eadde-5862-462f-ad0c-3032cb2a27e2" /> | **温度** |  [SHT35](I2C_SHT35) |
+| <img width="200" src="https://github.com/user-attachments/assets/b8bfd76b-9bf1-427c-88a1-34d1fcbc6ab2" />| **UNIT ENV-II** |  [SHT30](I2C_SHT30), BMP280 [利用方法](I2C_BMP280) |
+| <img width="200" src="https://github.com/user-attachments/assets/7cd8e6cd-9c39-4d5a-ba93-4f0eedb51753" /> | **UNIT ENV-IV** |  [SHT40](I2C_SHT40), BMP280 [利用方法](I2C_BMP280) |
+| <img width="200" src="https://github.com/user-attachments/assets/eb1873c1-883a-4ad0-9b54-fe8ef373e427" />| **温度・湿度・気圧・ガス** |  [BME688](I2C_BME688)|
+| <img width="200" src="https://github.com/user-attachments/assets/11271559-6ee6-453b-9edb-7281d4278946" />| **気圧** |  [DPS310](I2C_DPS310)|
+| <img width="200" src="https://github.com/user-attachments/assets/6de62d4d-26bf-4061-8f33-130bcef5ceb4" />| **紫外線** |  [VEML6070](I2C_VEML6070)|
+| <img width="200" src="https://github.com/user-attachments/assets/ea534ee0-6d3c-4c81-9c85-818ecbf5e876" />| **ステップカウンター** |  [BMA456](I2C_BMA456)|
+| <img width="200" src="https://github.com/user-attachments/assets/286db367-5a04-4770-84a1-cbf69df918f9" />| **照度・カラー** |  [TMG39931](I2C_TMG39931)|
+| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| **距離 (ToF)** |  [VL53L0X](I2C_VL53L0X)|
+| <img width="200" src="https://github.com/user-attachments/assets/5fdc256f-7c6f-45b9-b718-0be4a8103642" />| **CO2・温度・湿度** |  [SCD41](I2C_SCD41)|
+| <img width="200" src="https://github.com/user-attachments/assets/5fdc256f-7c6f-45b9-b718-0be4a8103642" />| **CO2** | [SCD30](I2C_SCD30)|
+| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| **タッチ** |  [MPR121](I2C_MPR121)|
+| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| **磁気** | [AS5600](I2C_AS5600)|
+| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| **3軸加速度** | [ADXL345](I2C_ADXL345)|
 
 
