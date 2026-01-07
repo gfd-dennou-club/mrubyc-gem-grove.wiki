@@ -35,7 +35,7 @@ i2c = I2C.new()
 accel = ADXL345.new(i2c, range: :G2)
 
 loop do
-  if accel.measure
+  if accel.read
     puts "X: #{accel.x}, Y: #{accel.y}, Z: #{accel.z}"
     puts "Roll: #{accel.roll}°, Pitch: #{accel.pitch}°"
 
