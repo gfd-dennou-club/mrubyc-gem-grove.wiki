@@ -66,5 +66,7 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 | <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| **磁気** | [AS5600](I2C_AS5600)|
 | <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| **3軸加速度** | [ADXL345](I2C_ADXL345)|
 | <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| **High precision RTC (リアルタイムクロック)** | [PCF85063](I2C_PCF85063)|
+| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| **16x2 LCD (White on Blue)* | [AQM0802A](I2C_AQM0802A)|
+| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| **LCD RGB backlight* | [AQM0802A](I2C_AQM0802A)|
 
 
