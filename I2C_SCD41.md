@@ -15,13 +15,7 @@ https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD41-p-5025.h
 ```ruby
 i2c = I2C.new()
 
-options = {
-  altitude: 0,        # 海抜100m
-  temp_offset: 3.5,   # 温度オフセット 3.5度
-  asc: false          # 自動校正オフ
-}
-
-scd = SCD41.new(i2c, options)
+scd = SCD41.new(i2c, altitude: 10, temp_offset: 2, asc: true)
 
 loop do
   if scd.read
