@@ -1,6 +1,3 @@
-
-![image](https://github.com/user-attachments/assets/eacc01d2-d0b0-4f50-871e-8dad70ce39f7)
-
 https://www.seeedstudio.com/Grove-Buzzer.html
 
 ## 特徴
