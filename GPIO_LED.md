@@ -1,7 +1,4 @@
 
-![image](https://github.com/user-attachments/assets/b842f4ef-4a15-42ee-a415-66cf092298cd)
-
-
 https://www.seeedstudio.com/Grove-LED-Pack-p-4364.html
 
 ## 特徴
