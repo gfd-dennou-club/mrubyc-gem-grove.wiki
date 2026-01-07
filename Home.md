@@ -19,10 +19,10 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 
 | 写真 | 機器名 | 特徴・詳細リンク |
 | :---: | :--- | :--- |
-| ![image](https://github.com/user-attachments/assets/b842f4ef-4a15-42ee-a415-66cf092298cd)  | **LED** | GPIO (OUT), PWM, [利用方法](GPIO_LED) |
-| ![image](https://github.com/user-attachments/assets/fba47617-2614-4c7f-b951-befb91631b5d)  | **ミニファン** | GPIO (OUT), PWM, [利用方法](GPIO_miniFan)|
-| ![image](https://github.com/user-attachments/assets/eacc01d2-d0b0-4f50-871e-8dad70ce39f7)  | **ブザー** | PWM, [利用方法](PWM_buzzer) |
-| ![image](https://github.com/user-attachments/assets/fea72aff-fcbe-4ee1-b911-fa357bc3e607)  | **サーボモータ** | PWM, [利用方法](PWM_servoMotor)|
+| <a href="https://www.seeedstudio.com/Grove-LED-Pack-p-4364.html"><img src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/g/r/grove-led-pack-all-2.jpg" width=200></a>  | **LED** | [GPIO (OUT), PWM](GPIO_LED) |
+| <a href="https://www.seeedstudio.com/Grove-Mini-Fan-v1-1.html"><img width=200 src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/h/t/httpsstatics3.seeedstudio.comseeedimg2016-06fplau7uf59lnoad5nqpjwxor.jpg"></a>| **miniファン** | [GPIO (OUT), PWM](GPIO_miniFan) |
+| <a href="https://www.seeedstudio.com/Grove-Buzzer.html"><img width=200 src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/h/t/httpsstatics3.seeedstudio.comseeedfile2018-08bazaar897328_1.jpg"></a>  | **ブザー** | [PWM](PWM_buzzer) |
+| <a href="https://www.seeedstudio.com/Grove-Servo.html"><img width=200 src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/h/t/httpsstatics3.seeedstudio.comseeedimg2016-06rjmxymiq9lqxkkxxwg6udxfm.jpg"></a>  | **サーボモータ** | [PWM](PWM_servoMotor)|
 
 
 ## ADC 
