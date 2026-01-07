@@ -23,9 +23,12 @@
 ```ruby
 i2c = I2C.new()
 
+puts "SCD30 Power-on wait..."
+sleep 5                         #SCD30 の起動時間はマイコンよりはるかに遅いので待ちを入れる
+
 scd = SCD30.new(i2c, altitude: 10, temp_offset: 2, asc: true)
 
-loop do
+loop do: 
   if scd.read
     puts "Temp: #{scd.temperature} C"
     puts "Humi: #{scd.humidity} %"
