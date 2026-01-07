@@ -4,7 +4,7 @@ GROVE コネクタには端子が 4 つあるが，回路としては SIG ピン
 
 | 写真 | 機器名 | 特徴・詳細リンク |
 | :---: | :--- | :--- |
-| ![image](https://github.com/user-attachments/assets/b842f4ef-4a15-42ee-a415-66cf092298cd)  | **LED** | GPIO (OUT), PWM, [利用方法](GPIO_LED) |
+| <a href="https://www.seeedstudio.com/Grove-LED-Pack-p-4364.html"><img src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/g/r/grove-led-pack-all-2.jpg" width=200></a>  | **LED** | GPIO (OUT), PWM, [利用方法](GPIO_LED) |
 | ![image](https://github.com/user-attachments/assets/fba47617-2614-4c7f-b951-befb91631b5d)  | **ミニファン** | GPIO (OUT), PWM,  [利用方法](GPIO_miniFan)|
 | ![image](https://github.com/user-attachments/assets/062371f6-3850-47cb-b95b-4b33b5f21287)  | **リレー** | GPIO (OUT), [利用方法](GPIO_relay) |
 | ![image](https://github.com/user-attachments/assets/0e26b7cf-1eef-465d-8a98-5dc64557e7fc)  | **タクトスイッチ** | GPIO (IN), [利用方法](GPIO_button)|
