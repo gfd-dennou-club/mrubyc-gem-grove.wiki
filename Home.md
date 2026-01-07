@@ -39,12 +39,6 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 | <a href=""><img width=200 src=""></a>| **温度センサ** | [ADC](ADC_TemperatureSensorV1.2)|
 | <a href=""><img width=200 src=""></a>  | **ロードセル(重量センサ)用ADC** | [HX711](ADC_LoadCell_HX711) |
 
-## その他
-
-| 写真 | 機器名 | 特徴・詳細リンク |
-| :---: | :--- | :--- |
-| <a href=""><img width=200 src=""></a>| **LED_strip** | [WS2813](LED_WS2813) |
-| <a href=""><img width=200 src=""></a>| **円形 LED** | [MY9221](circularLED)|
 
 ## I2C
 
@@ -70,4 +64,9 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 |<a href=""><img width=200 src=""></a>| **LCD RGB backlight** | [AQM0802A](I2C_AQM0802A)|
 |<a href=""><img width=200 src=""></a>| **RFID** | [AQM0802A](I2C_AQM0802A)|
 
+## その他
 
+| 写真 | 機器名 | 特徴・詳細リンク |
+| :---: | :--- | :--- |
+| <a href=""><img width=200 src=""></a>| **LED_strip** | [WS2813](LED_WS2813) |
+| <a href=""><img width=200 src=""></a>| **円形 LED** | [MY9221](circularLED)|
