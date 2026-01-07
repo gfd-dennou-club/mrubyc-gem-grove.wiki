@@ -1,6 +1,3 @@
-
-<img width="450" height="438" alt="image" src="https://github.com/user-attachments/assets/520811d4-d9b6-4e84-904c-9ef0094970aa" />
-
 https://wiki.seeedstudio.com/ja/Grove-Touch_Sensor/
 
 ## 特徴
