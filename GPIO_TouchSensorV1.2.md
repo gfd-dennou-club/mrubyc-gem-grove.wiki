@@ -11,6 +11,7 @@ https://wiki.seeedstudio.com/ja/Grove-Touch_Sensor/
 
 ```ruby
 touch_sensor = GPIO.new(36, GPIO::IN)
+#touch_sensor = GPIO.new(12, GPIO::IN|GPIO::PULL_UP)
 
 loop do
   # センサーの状態を読み取る (1 または 0)
