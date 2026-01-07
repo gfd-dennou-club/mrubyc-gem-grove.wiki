@@ -1,5 +1,3 @@
-![image](https://github.com/user-attachments/assets/062371f6-3850-47cb-b95b-4b33b5f21287)
-
 https://www.seeedstudio.com/Grove-Relay.html
 
 ## 特徴
