@@ -1,5 +1,3 @@
-![image](https://github.com/user-attachments/assets/fba47617-2614-4c7f-b951-befb91631b5d)
-
 https://www.seeedstudio.com/Grove-Mini-Fan-v1-1.html
 
 ## 特徴
