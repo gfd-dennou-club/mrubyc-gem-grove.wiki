@@ -2,14 +2,14 @@
 
 GROVE コネクタには端子が 4 つあるが，回路としては SIG ピンで GPIO 信号を扱うように作られている． GROVE コネクタをジャンパケーブルへ変換するケーブルを用いて，黒ケーブル (GND) を GND 端子に，赤ケーブル (VCC) を 3.3 V 端子に， 黄色ケーブル (SIG) を適当な空いている GPIO 端子に接続すればよい． 
 
-| 写真 | 機器名 | 特徴・詳細リンク |
+| 写真 | 機器名 | 動作方法 |
 | :---: | :--- | :--- |
-| <a href="https://www.seeedstudio.com/Grove-LED-Pack-p-4364.html"><img src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/g/r/grove-led-pack-all-2.jpg" width=200></a>  | **LED** | GPIO (OUT), PWM, [利用方法](GPIO_LED) |
-| ![image](https://github.com/user-attachments/assets/fba47617-2614-4c7f-b951-befb91631b5d)  | **ミニファン** | GPIO (OUT), PWM,  [利用方法](GPIO_miniFan)|
-| ![image](https://github.com/user-attachments/assets/062371f6-3850-47cb-b95b-4b33b5f21287)  | **リレー** | GPIO (OUT), [利用方法](GPIO_relay) |
-| ![image](https://github.com/user-attachments/assets/0e26b7cf-1eef-465d-8a98-5dc64557e7fc)  | **タクトスイッチ** | GPIO (IN), [利用方法](GPIO_button)|
-| ![image](https://github.com/user-attachments/assets/526f8d2f-38fc-4159-9ec4-5b7316fb56d3)  | **モーションセンサ** | GPIO (IN), [利用方法](GPIO_pirMotion) |
-| <img width="200" alt="image" src="https://github.com/user-attachments/assets/520811d4-d9b6-4e84-904c-9ef0094970aa" /> | **タッチセンサー** | GPIO (IN), [利用方法](GPIO_TouchSensorV1.2)|
+| <a href="https://www.seeedstudio.com/Grove-LED-Pack-p-4364.html"><img src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/g/r/grove-led-pack-all-2.jpg" width=200></a>  | **LED** | [GPIO (OUT), PWM](GPIO_LED) |
+| <a href="https://www.seeedstudio.com/Grove-Mini-Fan-v1-1.html"><img width=200 src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/h/t/httpsstatics3.seeedstudio.comseeedimg2016-06fplau7uf59lnoad5nqpjwxor.jpg"></a>| **miniファン** | [GPIO (OUT), PWM](GPIO_miniFan) |
+| <a href="https://www.seeedstudio.com/Grove-Relay.html"><img width=200 src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/h/t/httpsstatics3.seeedstudio.comseeedfile2018-07bazaar881127_3.jpg"></a> | **リレー** | [GPIO (OUT)](GPIO_relay) |
+| <a href="https://www.seeedstudio.com/Grove-Button.html"><img width=200 src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/p/e/perspectiive.jpg"></a>  | **タクトスイッチ** | [GPIO (IN)](GPIO_button)|
+| <a href="https://www.seeedstudio.com/Grove-PIR-Motion-Sensor.html"><img width=200 src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/h/t/httpsstatics3.seeedstudio.comseeedfile2018-07bazaar881121_3.jpg"></a>  | **モーションセンサ** | [GPIO (IN)](GPIO_pirMotion) |
+| <a href="https://www.seeedstudio.com/Grove-Touch-Sensor.html"> <img width="200" alt="image" src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/h/t/httpsstatics3.seeedstudio.comseeedfile2018-07bazaar881144_3.jpg" /> </a> | **タッチセンサー** | [GPIO (IN)](GPIO_TouchSensorV1.2)|
 
 ## PWM
 
