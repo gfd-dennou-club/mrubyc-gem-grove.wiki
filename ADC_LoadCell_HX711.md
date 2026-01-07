@@ -3,7 +3,7 @@ https://www.seeedstudio.com/Grove-ADC-for-Load-Cell-HX711-p-4361.html
 
 ## 特徴
 
-+ ロードセルを使う場合，HX711 のようなアンプが必要
++ ロードセル (重量センサ) を使う場合，HX711 のようなアンプが必要
 
 ## 接続方法
 
