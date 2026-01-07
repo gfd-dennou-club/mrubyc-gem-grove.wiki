@@ -2,6 +2,10 @@
 
 https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD41-p-5025.html
 
+## 特徴
+
++ 光音響方式: 赤外線を照射してガスが膨張・収縮する際の「音（振動）」をマイクで拾う
+
 ## 設定
 
 項目 | SCD30 推奨値 | SCD40 推奨値 | 備考
