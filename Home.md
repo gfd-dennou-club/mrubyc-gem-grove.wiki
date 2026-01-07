@@ -50,6 +50,7 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 
 | 写真 | 機器名 | 特徴・詳細リンク |
 | :---: | :--- | :--- |
+| <img width="200" src="https://github.com/user-attachments/assets/808eadde-5862-462f-ad0c-3032cb2a27e2" /> | **温度** |  [MCP9808](I2C_MCP9808) |
 | <img width="200" src="https://github.com/user-attachments/assets/808eadde-5862-462f-ad0c-3032cb2a27e2" /> | **温度** |  [SHT35](I2C_SHT35) |
 | <img width="200" src="https://github.com/user-attachments/assets/b8bfd76b-9bf1-427c-88a1-34d1fcbc6ab2" />| **UNIT ENV-II** |  [SHT30](I2C_SHT30), BMP280 [利用方法](I2C_BMP280) |
 | <img width="200" src="https://github.com/user-attachments/assets/7cd8e6cd-9c39-4d5a-ba93-4f0eedb51753" /> | **UNIT ENV-IV** |  [SHT40](I2C_SHT40), BMP280 [利用方法](I2C_BMP280) |
@@ -64,5 +65,6 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 | <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| **タッチ** |  [MPR121](I2C_MPR121)|
 | <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| **磁気** | [AS5600](I2C_AS5600)|
 | <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| **3軸加速度** | [ADXL345](I2C_ADXL345)|
+| <img width="200" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />| **High precision RTC (リアルタイムクロック)** | [PCF85063](I2C_PCF85063)|
 
 
