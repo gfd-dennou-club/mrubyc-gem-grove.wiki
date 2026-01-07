@@ -42,6 +42,16 @@ GROVE コネクタをジャンパケーブルへ変換するケーブルを用�
 
 ## I2C
 
+センサー系は基本的に以下のプログラム構造となるようメソッドを統一している
+```ruby
+i2c = I2C.new
+sensor = SENSOR.new( i2c, options )
+loop do
+  sensor.read              #値の読み込み
+  puts sensor.temperature  #温度の出力
+end
+```
+
 | 写真 | 機器名 | 特徴・詳細リンク |
 | :---: | :--- | :--- |
 |<a href=""><img width=200 src=""></a>| **UNIT ENV-II (温度・湿度・気圧)** |  [SHT30](I2C_SHT30), BMP280 [利用方法](I2C_BMP280) |
