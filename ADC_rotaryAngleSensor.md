@@ -1,5 +1,3 @@
-![image](https://github.com/user-attachments/assets/7a37896a-3626-4851-bbd1-d7e9866f3329)
-
 https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor.html
 
 ## 特徴
