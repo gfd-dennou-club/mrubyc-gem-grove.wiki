@@ -31,12 +31,12 @@ sleep 3                         #SCD30 の起動時間はマイコンよりは�
 
 scd = SCD30.new(i2c, altitude: 10, temp_offset: 2, asc: true)
 
-loop do: 
+loop do
   if scd.read
     puts "Temp: #{scd.temperature} C"
     puts "Humi: #{scd.humidity} %"
     puts "CO2: #{scd.co2} ppm"
   end
-  sleep 1
+  sleep 5
 end
 ```
