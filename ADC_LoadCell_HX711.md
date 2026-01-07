@@ -1,4 +1,3 @@
-<img width="400" src="https://github.com/user-attachments/assets/0168622c-0fbf-41a9-969c-4bc33a5a94d4" />
 
 https://www.seeedstudio.com/Grove-ADC-for-Load-Cell-HX711-p-4361.html
 
