@@ -1,5 +1,3 @@
-![image](https://github.com/user-attachments/assets/0e26b7cf-1eef-465d-8a98-5dc64557e7fc) 
-
 https://www.seeedstudio.com/Grove-Button.html
 
 ## 特徴
