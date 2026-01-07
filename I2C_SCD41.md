@@ -4,6 +4,12 @@ https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD41-p-5025.h
 
 ## 設定
 
+項目 | SCD30 推奨値 | SCD40 推奨値 | 備考
+-- | -- | -- | --
+高度 (altitude) | 0 (設置場所による) | 0 (設置場所による) | 高い場所ほど設定が重要
+温度補正 (temp_offset) | 2.0 〜 5.0 | 2.0 〜 5.0 | ボードの熱に合わせて調整
+自動校正 (asc) | true | true | 定期的に外気に触れる環境で有効
+計測間隔 (interval) | 2s (最短) | 5s (固定) | SCD40 は 5秒固定
 
 ## サンプル
 ```ruby
