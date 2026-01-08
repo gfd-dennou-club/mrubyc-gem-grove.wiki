@@ -1,27 +1,6 @@
-<img width="200" src="https://github.com/user-attachments/assets/7cd8e6cd-9c39-4d5a-ba93-4f0eedb51753" />
-
-
-## 設定
-
-再現性設定 (Repeatability) | 計測時間 (typ) | 消費電流 (計測時)
--- | -- | --
-High | 6.9 ms | 315 µA
-Medium | 3.7 ms | 315 µA
-Low | 1.3 ms | 315 µA
-
-## BMP との比較
-
-特徴 | SHTシリーズ (SHT3x/4x) | BMP280
--- | -- | --
-設定用語 | Repeatability (再現性) | Oversampling (オーバーサンプリング)
-設定値 | Low, Medium, High | x1, x2, x4, x8, x16
-仕組み | 1回の計測時間を長くし、内部で平均化を行う。 | 指定した回数分だけ連続計測し、ノイズを除去する。
-メリット | Highにするほど湿度の微振動（ノイズ）が減る。 | 倍率を上げるほど気圧（高度）のふらつきが減る。
-トレードオフ | 精度を上げると消費電力が増え、応答が遅くなる。 | 倍率を上げると計測時間が長くなり、消費電力が増える。
-
+https://docs.m5stack.com/ja/unit/Unit_ENV-IV
 
 ## サンプル
-
 ```ruby 
 i2c = I2C.new
 sht = SHT40.new(i2c, repeatability: :high) #デフォルトは :high
@@ -35,3 +14,25 @@ loop do
   sleep 1
 end
 ```
+
+## 設定
+
+初期化では，repeatability: を設定可能．設定しない場合は，デフォルトの :high が使われる．
+
+再現性設定 (repeatability:) | 計測時間 (typ) | 消費電流 (計測時)
+-- | -- | --
+:high | 6.9 ms | 315 µA
+:medium | 3.7 ms | 315 µA
+:low | 1.3 ms | 315 µA
+
+## 参考：BMP との比較
+
+特徴 | SHTシリーズ (SHT3x/4x) | BMP280
+-- | -- | --
+設定用語 | Repeatability (再現性) | Oversampling (オーバーサンプリング)
+設定値 | Low, Medium, High | x1, x2, x4, x8, x16
+仕組み | 1回の計測時間を長くし、内部で平均化を行う。 | 指定した回数分だけ連続計測し、ノイズを除去する。
+メリット | Highにするほど湿度の微振動（ノイズ）が減る。 | 倍率を上げるほど気圧（高度）のふらつきが減る。
+トレードオフ | 精度を上げると消費電力が増え、応答が遅くなる。 | 倍率を上げると計測時間が長くなり、消費電力が増える。
+
+
