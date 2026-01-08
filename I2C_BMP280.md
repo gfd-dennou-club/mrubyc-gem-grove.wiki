@@ -2,6 +2,10 @@ https://docs.m5stack.com/ja/unit/envII
 
 https://docs.m5stack.com/ja/unit/Unit_ENV-IV
 
+## 測定量
++ 気圧
++ 気温
+
 ## サンプル
 
 ```ruby
