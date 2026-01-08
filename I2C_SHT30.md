@@ -26,7 +26,7 @@ end
 :medium | 4.5 ms | 600 µA
 :low | 2.5 ms | 600 µA
 
-## BMP との比較
+## 参考：BMP との比較
 
 特徴 | SHTシリーズ (SHT3x/4x) | BMP280
 -- | -- | --
