@@ -1,10 +1,8 @@
+https://www.seeedstudio.com/Grove-16x2-LCD-White-on-Blue.html
+
 ## 特徴
 
 + 16 文字 x 2 行の液晶ディスプレイ
-
-## 注意
-
-+ 現在は ASCII 文字のみサポート
 
 ## サンプル
 
@@ -23,3 +21,7 @@ lcd.print("Hello?!")
 lcd.cursor(0, 1)
 lcd.print("from #{str}") #変数の埋め込み
 ```
+
+## 注意
+
++ 現在は ASCII 文字のみサポート
