@@ -18,11 +18,13 @@ end
 
 ## 設定
 
-再現性設定 (Repeatability) | 計測時間 (typ) | 消費電流 (計測時)
+初期化では，repeatability: を設定可能．設定しない場合は，デフォルトの :high が使われる．
+
+再現性設定 (repeatability:) | 計測時間 (typ) | 消費電流 (計測時)
 -- | -- | --
-High | 12.5 ms | 600 µA
-Medium | 4.5 ms | 600 µA
-Low | 2.5 ms | 600 µA
+:high | 12.5 ms | 600 µA
+:medium | 4.5 ms | 600 µA
+:low | 2.5 ms | 600 µA
 
 ## BMP との比較
 
