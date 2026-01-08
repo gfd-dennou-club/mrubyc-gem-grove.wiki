@@ -1,12 +1,31 @@
-<img width="400" src="https://github.com/user-attachments/assets/5fdc256f-7c6f-45b9-b718-0be4a8103642" />
-
 https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD41-p-5025.html
 
-## 特徴
+## 測定量
 
-+ 光音響方式: 赤外線を照射してガスが膨張・収縮する際の「音（振動）」をマイクで拾う
++ CO2 濃度
+  + 光音響方式: 赤外線を照射してガスが膨張・収縮する際の「音（振動）」をマイクで拾う
+⁺ 気温
++ 湿度
+
+## サンプル
+```ruby
+i2c = I2C.new()
+
+scd = SCD41.new(i2c, altitude: 10, temp_offset: 2, asc: true)
+
+loop do
+  if scd.read
+    puts "Temp: #{scd.temperature} C"
+    puts "Humi: #{scd.humidity} %"
+    puts "CO2: #{scd.co2} ppm"
+  end
+  sleep 1
+end
+```
 
 ## 設定
+
+センサー高度補正 (altitude:)，温度オフセット (temp_offset:)，自動自己校正 (asc: Automatic Self-Calibration) を設定可能．
 
 項目 | SCD30 推奨値 | SCD40 推奨値 | 備考
 -- | -- | -- | --
@@ -25,18 +44,3 @@ https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD41-p-5025.h
   + センサーの経年劣化や物理的な衝撃によるズレを自動で直す機能
   + デフォルト値は true
 
-## サンプル
-```ruby
-i2c = I2C.new()
-
-scd = SCD41.new(i2c, altitude: 10, temp_offset: 2, asc: true)
-
-loop do
-  if scd.read
-    puts "Temp: #{scd.temperature} C"
-    puts "Humi: #{scd.humidity} %"
-    puts "CO2: #{scd.co2} ppm"
-  end
-  sleep 1
-end
-```
