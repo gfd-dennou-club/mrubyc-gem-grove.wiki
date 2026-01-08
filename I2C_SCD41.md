@@ -27,7 +27,7 @@ end
 
 センサー高度補正 (altitude:)，温度オフセット (temp_offset:)，自動自己校正 (asc: Automatic Self-Calibration) を設定可能．
 
-項目 | SCD30 推奨値 | SCD40 推奨値 | 備考
+項目 | SCD30 推奨値 | SCD41 推奨値 | 備考
 -- | -- | -- | --
 高度 (altitude:) | 0 (設置場所による) | 0 (設置場所による) | 高い場所ほど設定が重要
 温度補正 (temp_offset:) | 2.0 〜 5.0 | 2.0 〜 5.0 | ボードの熱に合わせて調整
