@@ -70,8 +70,8 @@ end
 |<a href="https://www.seeedstudio.com/Grove-12-Key-Capacitive-I2C-Touch-Sensor-V3-MPR121-p-4694.html"><img width=200 src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/1/0/101020872_touch-sensor-v3.png"></a>| **タッチセンサ** | [MPR121](I2C_MPR121)|<a href="https://github.com/gfd-dennou-club/mrubyc-gem-grove/blob/main/src/mpr121.rb">mpr121.rb</a>|
 |<a href="https://www.seeedstudio.com/Grove-Step-Counter-BMA456.html"><img width=200 src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/h/t/httpsstatics3.seeedstudio.comseeedfile2018-10bazaar962676_perspective.jpg"></a>| **ステップカウンター** |  [BMA456](I2C_BMA456)|<a href="https://github.com/gfd-dennou-club/mrubyc-gem-grove/blob/main/src/bma456.rb">bma456.rb</a>|
 |<a href="https://www.seeedstudio.com/Grove-16x2-LCD-White-on-Blue.html"><img width=200 src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/h/t/httpsstatics3.seeedstudio.comseeedfile2018-10bazaar969249_front.jpg"></a>| **16x2 LCD (White on Blue)** | [AQM0802A](I2C_AQM0802A)|<a href="https://github.com/gfd-dennou-club/mrubyc-gem-grove/blob/main/src/aqm0802a.rb">aqm0802a.rb</a>|
-|<a href=""><img width=200 src=""></a>| **高精度リアルタイムクロック** | [PCF85063](I2C_PCF85063)|<a href="https://github.com/gfd-dennou-club/mrubyc-gem-grove/blob/main/src/bme688.rb">bmpe688.rb</a>|
-|<a href=""><img width=200 src=""></a>| **RFID** | [AQM0802A](I2C_AQM0802A)|<a href="https://github.com/gfd-dennou-club/mrubyc-gem-grove/blob/main/src/bme688.rb">bmpe688.rb</a>|
+|<a href="https://www.seeedstudio.com/Grove-High-Precision-RTC.html"><img width=200 src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/h/t/httpsstatics3.seeedstudio.comseeedimg2016-111gtdoessvtk0i3pa5jbxostb.jpg"></a>| **高精度リアルタイムクロック** | [PCF85063](I2C_PCF85063)|<a href="https://github.com/gfd-dennou-club/mrubyc-gem-grove/blob/main/src/pcf85063.rb">pcf85063.rb</a>|
+|<a href=""><img width=200 src=""></a>| **RFID** |||
 
 ## その他
 
