@@ -1,5 +1,23 @@
 https://www.seeedstudio.com/Grove-Gas-Sensor-BME688-p-5478.html
 
+## 測定量
+⁺ IAQインデックス (Indoor Air Quality, 室内空気質)
+  + ガスの抵抗値
++ 気温
++ 湿度
++ 気圧
+
+### IAQインデックスと室内空気質対応表
+
+| IAQ | Air Quolity |
+| :---: | :--- | 
+| 0-50 | good|
+|51-100| average|
+|101-150|little bad|
+|151-200|bad|
+|201-300| worse|
+|301-500| very bad|
+
 ## サンプル
 
 ```ruby
