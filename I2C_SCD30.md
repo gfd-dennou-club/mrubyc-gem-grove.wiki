@@ -21,7 +21,7 @@ loop do
     puts "Humi: #{scd.humidity} %"
     puts "CO2: #{scd.co2} ppm"
   end
-  sleep 5
+  sleep 10
 end
 ```
 
