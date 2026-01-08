@@ -1,4 +1,20 @@
-<img width="200" src="https://github.com/user-attachments/assets/b8bfd76b-9bf1-427c-88a1-34d1fcbc6ab2" />
+https://docs.m5stack.com/ja/unit/envII
+
+## サンプル
+
+```ruby 
+i2c = I2C.new
+sht = SHT30.new(i2c, repeatability: :high) #デフォルトは :high
+
+loop do
+  if sht.read
+    puts "----"
+    puts "temp: #{sht.temperature}"
+    puts "humi: #{sht.humidity}"
+  end
+  sleep 1
+end
+```
 
 ## 設定
 
@@ -19,18 +35,3 @@ Low | 2.5 ms | 600 µA
 トレードオフ | 精度を上げると消費電力が増え、応答が遅くなる。 | 倍率を上げると計測時間が長くなり、消費電力が増える。
 
 
-## サンプル
-
-```ruby 
-i2c = I2C.new
-sht = SHT30.new(i2c, repeatability: :high) #デフォルトは :high
-
-loop do
-  if sht.read
-    puts "----"
-    puts "temp: #{sht.temperature}"
-    puts "humi: #{sht.humidity}"
-  end
-  sleep 1
-end
-```
