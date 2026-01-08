@@ -1,5 +1,9 @@
 https://docs.m5stack.com/ja/unit/envII
 
+## 測定量
++ 気温
++ 湿度
+
 ## サンプル
 
 ```ruby 
