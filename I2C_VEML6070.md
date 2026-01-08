@@ -5,6 +5,7 @@ https://www.seeedstudio.com/Grove-I2C-UV-Sensor-VEML6070.html
 + 紫外線強度 (UV INDEX)
   + 生のカウント値
 + 紫外線強度 (UV INDEX) に基づく判定
+  + "Low", "Moderate", "High", "High", "Extreme"
 
 ## サンプル
 
