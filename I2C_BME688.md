@@ -1,7 +1,7 @@
 https://www.seeedstudio.com/Grove-Gas-Sensor-BME688-p-5478.html
 
 ## 測定量
-⁺ IAQインデックス (Indoor Air Quality, 室内空気質)
++ IAQインデックス (Indoor Air Quality, 室内空気質)
   + ガスの抵抗値
 + 気温
 + 湿度
