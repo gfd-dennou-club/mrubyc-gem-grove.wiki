@@ -1,5 +1,3 @@
-<img width="400" src="https://github.com/user-attachments/assets/f5a92abb-3533-4468-81cf-1997e05677f4" />
-
 https://docs.m5stack.com/ja/unit/TOF
 
 ## サンプル
