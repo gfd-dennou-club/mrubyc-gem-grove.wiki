@@ -1,25 +1,9 @@
-<img width="400" src="https://github.com/user-attachments/assets/d47eb6c0-8764-4032-8e57-5e537bc5bfa5" />
-
 https://www.seeedstudio.com/Grove-RGB-LED-WS2813-Mini-p-4269.html
 
 ## 特徴
 
-+ WS2813 は「NZR (Non-Return-to-Zero)」という方式で通信する．
-
-## クラス定義
-
-
-
-## 注意
-
-+ タイミングにシビアな部分は C 言語で拡張を書いている．
-+ ファームウェアのビルドの際は，以下のように led_strip を使う宣言が必要．
-
-```bash
-$ idf.py add-dependency "espressif/led_strip^3.0.0"
-$ make clean
-$ make
-```
++ 発色をプログラム制御可能な LED
+  + WS2813 は「NZR (Non-Return-to-Zero)」という方式で通信する．
 
 ## サンプル
 ```ruby
@@ -49,5 +33,18 @@ end
 
 ## 全てのLEDを一括でキーワード引数指定
 #strip.write_all(r: 100, g: 255, b: 50)
+```
+
+
+
+## 注意
+
++ タイミングにシビアな部分は C 言語で拡張を書いている．
++ ファームウェアのビルドの際は，以下のように led_strip を使う宣言が必要．
+
+```bash
+$ idf.py add-dependency "espressif/led_strip^3.0.0"
+$ make clean
+$ make
 ```
 
