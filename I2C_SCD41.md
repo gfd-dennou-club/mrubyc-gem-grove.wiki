@@ -4,7 +4,7 @@ https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD41-p-5025.h
 
 + CO2 濃度
   + 光音響方式: 赤外線を照射してガスが膨張・収縮する際の「音（振動）」をマイクで拾う
-⁺ 気温
++ 気温
 + 湿度
 
 ## サンプル
