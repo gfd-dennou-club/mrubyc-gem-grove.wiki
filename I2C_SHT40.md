@@ -1,5 +1,9 @@
 https://docs.m5stack.com/ja/unit/Unit_ENV-IV
 
+## 測定量
++ 気温
++ 湿度
+
 ## サンプル
 ```ruby 
 i2c = I2C.new
