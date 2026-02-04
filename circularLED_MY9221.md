@@ -18,7 +18,7 @@ https://www.seeedstudio.com/Grove-Circular-LED.html
 
 ## サンプル
 
-GROVE ケーブルの黄色線が DATA，白い路線が Clock となっている．
+GROVE ケーブルの黄色線が DATA，白い路線が Clock となっている．以下の例では，GROVE の I2C コネクタに円形 LED を接続している．
 
 ```ruby
 led = MY9221.new(dat_pin: 21, clk_pin: 22)
