@@ -14,7 +14,7 @@ https://www.seeedstudio.com/Grove-ADC-for-Load-Cell-HX711-p-4361.html
 
 ## サンプル
 
-GROVE ケーブルの黄色線が DATA，白い路線が Clock となっている．
+GROVE ケーブルの黄色線が DATA，白い路線が Clock となっている．以下の例は，GROVE の I2C コネクタに接続して動作させている．
 
 ```ruby
 hx711 = HX711.new(dat_pin: 21, clk_pin: 22)
