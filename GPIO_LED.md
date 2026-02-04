@@ -49,3 +49,21 @@ CON1 (GPIO 27) と CON2 (GPIO 14) に接続した場合と，CON8 (GPIO2) に接
 https://github.com/user-attachments/assets/b0d30940-34e6-4cbb-91ba-6eb07246b2eb
 
 https://github.com/user-attachments/assets/070e94fb-e7a2-4d1d-a221-4c8552006290
+
+なお，上記を確かめる際，プログラムは以下のように書いた．
+
+```ruby
+led1 = GPIO.new(27, GPIO::OUT)
+led2 = GPIO.new(14, GPIO::OUT)
+led3 = GPIO.new(2, GPIO::OUT)
+loop do
+  led1.write(1)
+  led2.write(1)
+  led3.write(1)
+  sleep 1
+  led1.write(0)
+  led2.write(0)
+  led3.write(0)
+  sleep 1
+end
+```
