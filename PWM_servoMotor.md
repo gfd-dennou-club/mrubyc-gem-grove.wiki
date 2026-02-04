@@ -10,7 +10,7 @@ https://www.seeedstudio.com/Grove-Servo.html
   + パルス幅が 1 ms の時にサーボモーターの軸の角度が 0 度となる．
   + パルス幅が 2 ms の時にサーボモーターの軸の角度は 90 度となる．
 
-+ 電圧は 5 V ピンにつなぐとよい．
++ 電圧 3.3 V では動かない．電池ボックスを接続するなどして 5 V で動かすことが必要．
 
 ![servo](https://github.com/gfd-dennou-club/mrubyc-esp32/assets/32918854/95121a70-b6b7-4d6b-8266-81a8d706ef26)
 
