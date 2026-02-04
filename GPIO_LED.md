@@ -39,7 +39,7 @@ end
 
 可変抵抗 (オレンジの部分) の平らな辺をコネクタに向けると，LED の明るさが最大となる．
 
-<img width="615" height="578" alt="image" src="https://github.com/user-attachments/assets/b70c9644-74fe-4c1b-9822-5f26557e5ffa" />
+<img width=400 src="https://github.com/user-attachments/assets/b70c9644-74fe-4c1b-9822-5f26557e5ffa" />
 
 ## [確認中] 松江 Kosen Hack で利用している基板の癖(?)
 
@@ -47,4 +47,5 @@ CON1 (GPIO 27) と CON2 (GPIO 14) に接続した場合と，CON8 (GPIO2) に接
 
 
 https://github.com/user-attachments/assets/b0d30940-34e6-4cbb-91ba-6eb07246b2eb
+
 https://github.com/user-attachments/assets/070e94fb-e7a2-4d1d-a221-4c8552006290
