@@ -9,7 +9,7 @@ https://www.seeedstudio.com/Grove-Buzzer.html
 ブザーで 440 Hz の音を鳴らす．以下の例では GROVE ケーブルの SIG (黄色) ケーブルを 14 ピンに接続．
 
 ```ruby
-pwm0 = PWM.new( 14 )
+pwm0 = PWM.new( 14, timer:0, frequency:1000, duty:0 )
 pwm0.freq(440) # 周波数の設定．440Hz に
 pwm0.duty(50)  # デューティー比を 50% に
 sleep 5        # 5 秒鳴らし続ける
