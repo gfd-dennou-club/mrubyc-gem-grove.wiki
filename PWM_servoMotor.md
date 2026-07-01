@@ -19,7 +19,7 @@ https://www.seeedstudio.com/Grove-Servo.html
 以下の例では GROVE ケーブルの SIG (黄色) ケーブルを 27 ピンに接続．
 
 ```
-servo = PWM.new(27, timer:1, frequency:50)  # 周波数は 50 に
+servo = PWM.new(27, timer:1, frequency:50, duty:0)  # 周波数は 50 に
 loop do
   servo.pulse_width_us( 1000 )
   sleep 1
