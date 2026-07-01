@@ -26,7 +26,7 @@ end
 デューティー比を段階的に変更することで LED の明るさを段階的に変える．以下の例では GROVE ケーブルの SIG (黄色) ケーブルを 14 ピンに接続．
 
 ```ruby
-led = PWM.new(14, timer: 0)
+led = PWM.new(14, timer:0, frequency:1000, duty:0)
 num = 0
 loop do
   led.duty(num)           #デューティー比の設定．単位はパーセント．
