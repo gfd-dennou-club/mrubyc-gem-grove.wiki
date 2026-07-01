@@ -10,7 +10,7 @@ https://www.seeedstudio.com/Grove-Buzzer.html
 
 ```ruby
 pwm0 = PWM.new( 14, timer:0, frequency:1000, duty:0 )
-pwm0.freq(440) # 周波数の設定．440Hz に
+pwm0.frequency(440) # 周波数の設定．440Hz に
 pwm0.duty(50)  # デューティー比を 50% に
 sleep 5        # 5 秒鳴らし続ける
 pwm0.duty(0)   # デューティー比を 0% に = 消音
