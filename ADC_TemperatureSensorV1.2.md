@@ -27,9 +27,10 @@ loop do
     temperature = 1.0 / (Math.log(resistance / 10000.0) / b + 1.0 / 298.15) - 273.15
 
     # 出力
-    puts "Voltage: #{v_out} V, Temperature: #{temperature} C"
+    puts "Voltage: " + v_out + "V"
+    puts "Temperature: " + temperature + "C"
   else
-    puts "Invalid voltage: #{v_out}V. Check connection or VCC setting."
+    puts "Invalid voltage"
   end
 
   sleep 1
