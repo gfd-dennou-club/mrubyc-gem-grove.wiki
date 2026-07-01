@@ -10,21 +10,21 @@ https://wiki.seeedstudio.com/ja/Grove-Temperature_Sensor_V1.2/
 ## サンプルプログラム
 
 ```ruby
-VCC = 3.3  # 電源電圧
-B = 3975.0 # サーミスタのB定数
+vcc = 3.3  # 電源電圧
+b = 3975.0 # サーミスタのB定数
 
 sensor = ADC.new(36)
 
 loop do
   v_out = sensor.read # 電圧を直接取得
 
-  if v_out > 0 && v_out < VCC
+  if v_out > 0 && v_out < vcc
     # 1. 電圧からサーミスタの抵抗値を計算
-    # 10kΩの分圧回路： R = 10000 * (Vcc / Vout - 1)
-    resistance = 10000.0 * (VCC / v_out - 1.0)
+    # 10kΩの分圧回路： R = 10000 * (vcc / Vout - 1)
+    resistance = 10000.0 * (vcc / v_out - 1.0)
 
     # 2. 抵抗値から温度（摂氏）を計算
-    temperature = 1.0 / (Math.log(resistance / 10000.0) / B + 1.0 / 298.15) - 273.15
+    temperature = 1.0 / (Math.log(resistance / 10000.0) / b + 1.0 / 298.15) - 273.15
 
     # 出力
     puts "Voltage: #{v_out} V, Temperature: #{temperature} C"
