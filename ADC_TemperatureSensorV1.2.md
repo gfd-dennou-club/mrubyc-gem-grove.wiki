@@ -16,7 +16,7 @@ B = 3975.0 # サーミスタのB定数
 sensor = ADC.new(36)
 
 loop do
-  v_out = sensor.read.to_f # 電圧を直接取得
+  v_out = sensor.read # 電圧を直接取得
 
   if v_out > 0 && v_out < VCC
     # 1. 電圧からサーミスタの抵抗値を計算
