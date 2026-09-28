@@ -16,9 +16,9 @@ lcd = AQM0802A.new(i2c)
 # LCD に "Hello World" 表示
 lcd.clear          #初期化
 str = "ESP"        #変数に値を代入
-lcd.cursor(line:1)   
+lcd.cursor(line:1)   #1行目にカーソル移動
 lcd.print("Hello?!")
-lcd.cursor(line:2)
+lcd.cursor(line:2)   #2行目にカーソル移動
 lcd.print("from #{str}") #変数の埋め込み
 ```
 
